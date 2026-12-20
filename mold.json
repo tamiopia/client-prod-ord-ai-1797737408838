@@ -2,11 +2,19 @@
   "product_id": "prod-ord-ai-1797737408838",
   "client_name": "Larkspur Pantry",
   "signoff": "Larkspur Pantry Support",
-  "created_at": "2026-12-20T03:30:15.975Z",
+  "created_at": "2026-12-20T03:31:13.582Z",
   "learned": {
-    "approval_limit_cents": 10000
+    "pause_max_weeks": 12,
+    "change_cutoff_time": "Monday 12:00",
+    "change_cutoff_holiday": "Monday 12:00",
+    "cancel_full_refund": true
   },
   "defaults_marked": [
+    {
+      "key": "approval_limit_cents",
+      "value": 10000,
+      "source": "published default"
+    },
     {
       "key": "holiday_live",
       "value": false,
@@ -20,11 +28,15 @@
   ],
   "policy": {
     "approval_limit_cents": 10000,
+    "pause_max_weeks": 12,
+    "change_cutoff_time": "Monday 12:00",
+    "change_cutoff_holiday": "Monday 12:00",
+    "cancel_full_refund": true,
     "holiday_live": false,
     "signoff": "Larkspur Pantry Support"
   },
   "rules": [],
-  "conversations": 23,
+  "conversations": 2,
   "answered": 2,
   "research": [
     {
@@ -62,5 +74,5 @@
     "teamchat_request_approval",
     "view"
   ],
-  "change": null
+  "change": "December change: for Thursday deliveries the box-change cutoff moves to Monday 12:00 Irish time, paused subscriptions can extend up to 12 weeks, and cancelled boxes are refunded in full with no fee."
 }
